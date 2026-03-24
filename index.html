@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="bn" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+  <title>লাইলাতুল কদর — ইবাদাত সঙ্গী</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Bengali:wght@400;600;700&family=Noto+Sans+Bengali:wght@300;400;500;600&family=Amiri:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="stars" id="stars"></div>
+    <div class="hero-glow"></div>
+    <div class="crescent">🌙</div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">রমাদানের শেষ ১০ রাত</p>
+      <h1 class="hero-title">লাইলাতুল কদর<br/><span class="gold">ইবাদাত সঙ্গী</span></h1>
+      <p class="hero-subtitle">নামাজ, জিকির, কুরআন, দুআ এবং সম্পূর্ণ রাতের গাইড</p>
+      <p class="quran-verse-hero">"লাইলাতুল কদর হাজার মাসের চেয়েও উত্তম।"<span class="ref">— সূরা আল-কদর: ৩</span></p>
+      <div class="hero-nav">
+        <a href="#signs" class="nav-pill">🌟 লক্ষণ</a>
+        <a href="#salah" class="nav-pill">🕌 নামাজ</a>
+        <a href="#tasbih" class="nav-pill">📿 জিকির</a>
+        <a href="#dua" class="nav-pill">🤲 দুআ</a>
+        <a href="#quran" class="nav-pill">📖 কুরআন</a>
+        <a href="#schedule" class="nav-pill">🕐 সময়সূচি</a>
+      </div>
+    </div>
+    <div class="scroll-hint">↓ নিচে স্ক্রোল করুন</div>
+  </section>
+
+  <!-- Nav Bar (sticky) -->
+  <nav class="sticky-nav" id="stickyNav">
+    <a href="#top">🌙</a>
+    <a href="#signs">লক্ষণ</a>
+    <a href="#salah">নামাজ</a>
+    <a href="#tasbih">জিকির</a>
+    <a href="#dua">দুআ</a>
+    <a href="#quran">কুরআন</a>
+    <a href="#schedule">সময়</a>
+  </nav>
+
+  <!-- ====== SIGNS OF LAYLATUL QADR ====== -->
+  <section class="section" id="signs">
+    <div class="section-header">
+      <span class="section-badge">🌟 পরিচয়</span>
+      <h2>লাইলাতুল কদর কীভাবে চিনবেন?</h2>
+      <p class="section-sub">হাদিসে বর্ণিত লক্ষণসমূহ</p>
+    </div>
+    <div class="info-grid">
+      <div class="info-card gold-border">
+        <span class="info-icon">🌤️</span>
+        <h3>পরদিন সকালে মৃদু সূর্যোদয়</h3>
+        <p>সূর্য উঠবে কিন্তু খুব তীব্র আলো ছাড়া, মৃদু ও শান্ত — যেন ডিমের মতো সাদাটে।</p>
+        <p class="hadith-small">— মুসলিম, হাদিস: ৭৬২</p>
+      </div>
+      <div class="info-card">
+        <span class="info-icon">🌙</span>
+        <h3>রাত শান্ত ও মনোরম</h3>
+        <p>রাতটি অত্যন্ত শান্ত, নাতিশীতোষ্ণ — না খুব গরম, না খুব ঠান্ডা।</p>
+        <p class="hadith-small">— ইবনে খুজায়মা</p>
+      </div>
+      <div class="info-card">
+        <span class="info-icon">⭐</span>
+        <h3>বেজোড় রাতসমূহে খোঁজুন</h3>
+        <p>শেষ ১০ রাতের বেজোড় রাতগুলো: ২১, ২৩, ২৫, ২৭, ২৯ রমাদান। বিশেষত ২৭ রমাদান।</p>
+        <p class="hadith-small">— বুখারি, হাদিস: ২০১৭</p>
+      </div>
+      <div class="info-card">
+        <span class="info-icon">💫</span>
+        <h3>অন্তরে বিশেষ অনুভূতি</h3>
+        <p>অনেক মুমিন বান্দা এই রাতে ইবাদাতে অসাধারণ প্রশান্তি ও আনন্দ অনুভব করেন।</p>
+        <p class="hadith-small">— আলেমদের বর্ণনা</p>
+      </div>
+    </div>
+    <div class="hadith-banner">
+      <p class="hadith-arabic">مَنْ قَامَ لَيْلَةَ الْقَدْرِ إِيمَانًا وَاحْتِسَابًا غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ</p>
+      <p class="hadith-bangla">"যে ব্যক্তি ঈমান ও সওয়াবের আশায় লাইলাতুল কদরে রাত জেগে ইবাদাত করবে, তার পূর্ববর্তী সমস্ত গুনাহ মাফ করা হবে।"</p>
+      <p class="hadith-ref">— বুখারি: ১৯০১, মুসলিম: ৭৬০</p>
+    </div>
+  </section>
+
+  <!-- ====== NIGHT SCHEDULE ====== -->
+  <section class="section" id="schedule">
+    <div class="section-header">
+      <span class="section-badge">🕐 পরিকল্পনা</span>
+      <h2>রাতের ইবাদাত সময়সূচি</h2>
+      <p class="section-sub">পুরো রাতটি কীভাবে কাজে লাগাবেন</p>
+    </div>
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-time">এশার পর</div>
+        <div class="timeline-content">
+          <h3>🕌 এশার নামাজ ও নিয়ত</h3>
+          <p>জামাতে এশার নামাজ পড়ুন। মনে মনে দৃঢ় নিয়ত করুন যে আজ রাত আল্লাহর জন্য কাটাবেন। ফোন সাইলেন্ট করুন, সংসারের কাজ শেষ করুন।</p>
+          <div class="timeline-tag">⏱ ৩০ মিনিট</div>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">রাত ১০-১১টা</div>
+        <div class="timeline-content">
+          <h3>📖 কুরআন তিলাওয়াত</h3>
+          <p>সূরা আল-কদর, সূরা ইয়াসিন, সূরা আর-রাহমান এবং সূরা বাকারার শেষ ২ আয়াত তিলাওয়াত করুন। অর্থ বুঝে পড়ার চেষ্টা করুন।</p>
+          <div class="timeline-tag">⏱ ১ ঘণ্টা</div>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">রাত ১১টা - ১২টা</div>
+        <div class="timeline-content">
+          <h3>📿 জিকির ও ইস্তিগফার</h3>
+          <p>কদরের বিশেষ দুআ, তাসবিহ ও ইস্তিগফার করুন। তাসবিহ গণনাকারী ব্যবহার করুন। অন্তত ১০০ বার "আল্লাহুম্মা ইন্নাকা আফুউন..." পড়ুন।</p>
+          <div class="timeline-tag">⏱ ১ ঘণ্টা</div>
+        </div>
+      </div>
+      <div class="timeline-item highlight">
+        <div class="timeline-time">রাত ১টা - ৩টা</div>
+        <div class="timeline-content">
+          <h3>🌟 তাহাজ্জুদ নামাজ (সর্বোত্তম সময়)</h3>
+          <p>রাতের শেষ তৃতীয়াংশে তাহাজ্জুদ পড়ুন — এটি সবচেয়ে মূল্যবান সময়। আল্লাহ এই সময় বান্দার দুআ সবচেয়ে বেশি কবুল করেন।</p>
+          <div class="timeline-tag gold-tag">⭐ সর্বোত্তম সময়</div>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">রাত ৩টা - সেহরি</div>
+        <div class="timeline-content">
+          <h3>🤲 ব্যক্তিগত দুআ ও মোনাজাত</h3>
+          <p>সেহরির আগে আল্লাহর কাছে মন খুলে চান — দুনিয়া ও আখিরাতের জন্য। জীবনের সব চাওয়া, পরিবারের জন্য, উম্মাহর জন্য দুআ করুন।</p>
+          <div class="timeline-tag">⏱ ১+ ঘণ্টা</div>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-time">সেহরির সময়</div>
+        <div class="timeline-content">
+          <h3>🍽️ সেহরি ও ফজর</h3>
+          <p>সেহরি খান, আরও কিছু দুআ করুন, তারপর ফজরের নামাজ পড়ুন। ফজর জামাতে পড়া অত্যন্ত ফজিলতপূর্ণ।</p>
+          <div class="timeline-tag">⏱ রাত শেষ</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== SALAH GUIDE ====== -->
+  <section class="section" id="salah">
+    <div class="section-header">
+      <span class="section-badge">🕌 নামাজ গাইড</span>
+      <h2>তাহাজ্জুদ ও নফল নামাজ</h2>
+      <p class="section-sub">সঠিক নিয়মে পড়ার সম্পূর্ণ গাইড</p>
+    </div>
+
+    <!-- Tahajjud -->
+    <div class="salah-card">
+      <div class="salah-header">
+        <h3>তাহাজ্জুদ নামাজ</h3>
+        <span class="salah-rakah">২-১২ রাকাত</span>
+      </div>
+      <div class="salah-info-row">
+        <div class="salah-info-item">
+          <span class="label">সময়</span>
+          <span class="value">এশার পর থেকে ফজরের আগ পর্যন্ত (রাতের শেষ তৃতীয়াংশ সর্বোত্তম)</span>
+        </div>
+        <div class="salah-info-item">
+          <span class="label">নিয়ত</span>
+          <span class="value arabic-sm">نَوَيْتُ أَنْ أُصَلِّيَ رَكْعَتَيْنِ صَلاةَ التَّهَجُّدِ</span>
+          <span class="value">নাওয়াইতু আন উসাল্লিয়া রাকআতাইনি সালাতাত তাহাজ্জুদি</span>
+        </div>
+      </div>
+      <div class="steps-accordion" id="tahajjudSteps">
+        <button class="accordion-trigger" onclick="toggleAccordion('tahajjudBody')">
+          ধাপে ধাপে পড়ার নিয়ম দেখুন ▾
+        </button>
+        <div class="accordion-body hidden" id="tahajjudBody">
+          <div class="step-list">
+            <div class="step-item">
+              <span class="step-num">১</span>
+              <div>
+                <strong>ঘুম থেকে উঠুন</strong>
+                <p>রাতের যেকোনো সময় উঠুন। ফজর আজানের অন্তত ১৫ মিনিট আগে উঠলে ভালো। অজু করে নিন।</p>
+              </div>
+            </div>
+            <div class="step-item">
+              <span class="step-num">২</span>
+              <div>
+                <strong>উঠার দুআ পড়ুন</strong>
+                <p class="arabic-text">الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُورُ</p>
+                <p>"আলহামদুলিল্লাহিল্লাজি আহইয়ানা বা'দা মা আমাতানা ওয়া ইলাইহিন নুশুর"</p>
+                <p class="meaning-text">"সেই আল্লাহর প্রশংসা যিনি আমাদের মৃত্যু দেওয়ার পর আবার জীবিত করলেন।"</p>
+              </div>
+            </div>
+            <div class="step-item">
+              <span class="step-num">৩</span>
+              <div>
+                <strong>২ রাকাত হালকা নামাজ দিয়ে শুরু করুন</strong>
+                <p>নবী ﷺ তাহাজ্জুদ শুরুর আগে ২ রাকাত সংক্ষিপ্ত নামাজ পড়তেন। (মুসলিম: ৭৬৭)</p>
+              </div>
+            </div>
+            <div class="step-item">
+              <span class="step-num">৪</span>
+              <div>
+                <strong>২ রাকাত করে পড়তে থাকুন</strong>
+                <p>প্রতি ২ রাকাত পর সালাম ফেরান। ২, ৪, ৬, ৮ বা সর্বোচ্চ ১২ রাকাত পড়া যায়। প্রতি রাকাতে সূরা ফাতিহার পর যেকোনো সূরা মিলিয়ে পড়ুন।</p>
+              </div>
+            </div>
+            <div class="step-item">
+              <span class="step-num">৫</span>
+              <div>
+                <strong>সুজুদে বেশি দুআ করুন</strong>
+                <p>নবী ﷺ বলেছেন: বান্দা সিজদায় আল্লাহর সবচেয়ে কাছে থাকে। এই সময়ে বেশি দুআ করুন।</p>
+                <p class="hadith-small">— মুসলিম: ৪৮২</p>
+              </div>
+            </div>
+            <div class="step-item">
+              <span class="step-num">৬</span>
+              <div>
+                <strong>বিতর দিয়ে শেষ করুন</strong>
+                <p>তাহাজ্জুদ শেষ করুন ১ বা ৩ রাকাত বিতর নামাজ দিয়ে। রাতের সমস্ত নামাজ বিজোড় সংখ্যায় শেষ করতে হয়।</p>
+                <p class="hadith-small">— বুখারি: ৯৯২</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Witr -->
+    <div class="salah-card">
+      <div class="salah-header">
+        <h3>বিতর নামাজ</h3>
+        <span class="salah-rakah">১ বা ৩ রাকাত</span>
+      </div>
+      <p class="salah-desc">বিতর নামাজ রাতের শেষ নামাজ। এটি ওয়াজিব (অনেকের মতে)। প্রতি রাতে পড়া উচিত।</p>
+      <div class="accordion-body" style="display:block; padding: 0; border: none;">
+        <div class="step-list">
+          <div class="step-item">
+            <span class="step-num">১</span>
+            <div>
+              <strong>৩ রাকাত বিতর (সর্বোত্তম)</strong>
+              <p>প্রথম রাকাতে সূরা আল-আলা, দ্বিতীয়তে সূরা আল-কাফিরূন, তৃতীয়তে সূরা আল-ইখলাস পড়ুন।</p>
+            </div>
+          </div>
+          <div class="step-item">
+            <span class="step-num">২</span>
+            <div>
+              <strong>কুনুতে বিতর দুআ পড়ুন (তৃতীয় রাকাতে)</strong>
+              <p class="arabic-text">اللَّهُمَّ اهْدِنِي فِيمَنْ هَدَيْتَ وَعَافِنِي فِيمَنْ عَافَيْتَ</p>
+              <p>"আল্লাহুম্মাহদিনি ফিমান হাদাইতা, ওয়া আফিনি ফিমান আফাইতা..."</p>
+              <p class="meaning-text">"হে আল্লাহ! আপনি যাদের হিদায়াত দিয়েছেন আমাকেও তাদের মধ্যে হিদায়াত দিন..."</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Quick Nafil -->
+    <div class="salah-card">
+      <div class="salah-header">
+        <h3>নফল নামাজের ফজিলত</h3>
+        <span class="salah-rakah">যেকোনো সংখ্যা</span>
+      </div>
+      <div class="fazilat-list">
+        <div class="fazilat-item">
+          <span class="fazilat-icon">🌟</span>
+          <div>
+            <strong>তাহিয়্যাতুল অজু</strong>
+            <p>অজু করার পরপরই ২ রাকাত পড়ুন — এটি জান্নাতে প্রবেশের একটি কারণ হতে পারে।</p>
+            <p class="hadith-small">— বুখারি: ১১৪৯</p>
+          </div>
+        </div>
+        <div class="fazilat-item">
+          <span class="fazilat-icon">🕌</span>
+          <div>
+            <strong>তাহিয়্যাতুল মসজিদ</strong>
+            <p>মসজিদে প্রবেশ করলে বসার আগে ২ রাকাত পড়া সুন্নত।</p>
+            <p class="hadith-small">— বুখারি: ৪৪৪</p>
+          </div>
+        </div>
+        <div class="fazilat-item">
+          <span class="fazilat-icon">💫</span>
+          <div>
+            <strong>সালাতুত তাসবিহ</strong>
+            <p>৪ রাকাত বিশেষ নামাজ — প্রতিটি সূরা পড়ার পরে ও রুকু-সিজদায় ১৫+১০+১০+১০ বার "সুবহানাল্লাহি ওয়াল হামদুলিল্লাহি ওয়া লা ইলাহা ইল্লাল্লাহু ওয়াল্লাহু আকবার" পড়ুন।</p>
+            <p class="hadith-small">— আবু দাউদ: ১২৯৭</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sujud -->
+    <div class="info-banner teal-banner">
+      <h3>💡 সিজদায় যা পড়বেন</h3>
+      <p class="arabic-text-lg">سُبْحَانَكَ اللَّهُمَّ رَبَّنَا وَبِحَمْدِكَ اللَّهُمَّ اغْفِرْ لِي</p>
+      <p>"সুবহানাকাল্লাহুম্মা রব্বানা ওয়া বিহামদিকা, আল্লাহুম্মাগফির লি"</p>
+      <p class="meaning-text">"হে আল্লাহ! আপনি পবিত্র, হে আমাদের রব! আপনার প্রশংসাসহ পবিত্রতা বর্ণনা করি। হে আল্লাহ! আমাকে ক্ষমা করুন।"</p>
+      <p class="hadith-small">— বুখারি: ৮১৭ (নবী ﷺ রুকু ও সিজদায় এটি বেশি পড়তেন)</p>
+    </div>
+  </section>
+
+  <!-- ====== DIGITAL TASBIH ====== -->
+  <section class="section tasbih-section" id="tasbih">
+    <div class="section-header">
+      <span class="section-badge">📿 ডিজিটাল তাসবিহ</span>
+      <h2>জিকির কাউন্টার</h2>
+    </div>
+
+    <div class="zikr-selector">
+      <label>জিকির বেছে নিন:</label>
+      <select id="zikrSelect">
+        <option value="subhanallah">সুবহানাল্লাহ</option>
+        <option value="alhamdulillah">আলহামদুলিল্লাহ</option>
+        <option value="allahuakbar">আল্লাহু আকবার</option>
+        <option value="lailaha">লা ইলাহা ইল্লাল্লাহ</option>
+        <option value="astaghfirullah">আস্তাগফিরুল্লাহ</option>
+        <option value="qadr_dua" selected>আল্লাহুম্মা ইন্নাকা আফুউন...</option>
+        <option value="salawat">দরুদ শরীফ</option>
+        <option value="hasbunallah">হাসবুনাল্লাহ...</option>
+      </select>
+    </div>
+
+    <div class="zikr-display">
+      <p id="zikrArabic" class="zikr-arabic">اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي</p>
+      <p id="zikrBangla" class="zikr-bangla">আল্লাহুম্মা ইন্নাকা আফুউন তুহিব্বুল আফওয়া ফা'ফু আন্নি</p>
+      <p id="zikrMeaning" class="zikr-meaning">"হে আল্লাহ! আপনি ক্ষমাশীল, ক্ষমা করতে ভালোবাসেন — আমাকে ক্ষমা করুন।"</p>
+    </div>
+
+    <div class="target-selector">
+      <span>লক্ষ্য:</span>
+      <button class="target-btn active" data-target="33">৩৩</button>
+      <button class="target-btn" data-target="100">১০০</button>
+      <button class="target-btn" data-target="500">৫০০</button>
+      <button class="target-btn" data-target="1000">১০০০</button>
+    </div>
+
+    <div class="tasbih-container">
+      <button class="tasbih-btn" id="tasbihBtn">
+        <span class="count-number" id="tasbihCount">০</span>
+        <span class="tap-hint">ট্যাপ করুন</span>
+      </button>
+    </div>
+
+    <div class="progress-wrap">
+      <div class="progress-bar">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+      <p class="progress-label" id="progressLabel">০ / ৩৩</p>
+    </div>
+
+    <div class="tasbih-controls">
+      <button class="btn-secondary" id="resetBtn">রিসেট</button>
+      <label class="toggle-label">
+        <input type="checkbox" id="soundToggle" /> 🔊 শব্দ
+      </label>
+      <label class="toggle-label">
+        <input type="checkbox" id="vibrateToggle" checked /> 📳 ভাইব্রেশন
+      </label>
+    </div>
+
+    <!-- Tasbih Fazilat -->
+    <div class="tasbih-fazilat">
+      <h4>জিকিরের ফজিলত</h4>
+      <div class="fazilat-pills">
+        <div class="fazilat-pill">
+          <strong>৩৩+৩৩+৩৪ =</strong>
+          <span>১০০ বার তাসবিহ — হাজার গুনাহ মাফ</span>
+        </div>
+        <div class="fazilat-pill">
+          <strong>সুবহানাল্লাহ</strong>
+          <span>মিজানে সবচেয়ে ভারী জিকির (মুসলিম: ৯৯৩)</span>
+        </div>
+        <div class="fazilat-pill">
+          <strong>লা ইলাহা ইল্লাল্লাহ</strong>
+          <span>সর্বোত্তম দুআ — তিরমিজি: ৩৩৮৩</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== DUA SECTION ====== -->
+  <section class="section dua-section" id="dua">
+    <div class="section-header">
+      <span class="section-badge">🤲 দুআ সংকলন</span>
+      <h2>লাইলাতুল কদরের দুআসমূহ</h2>
+      <p class="section-sub">হাদিসে বর্ণিত সর্বোত্তম দুআগুলো</p>
+    </div>
+
+    <!-- Main Qadr Dua -->
+    <div class="dua-card featured">
+      <div class="dua-badge">⭐ সবচেয়ে গুরুত্বপূর্ণ দুআ</div>
+      <p class="dua-arabic">اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي</p>
+      <p class="dua-transliteration">আল্লাহুম্মা ইন্নাকা আফুউন<br/>তুহিব্বুল আফওয়া ফা'ফু আন্নি</p>
+      <p class="dua-meaning-full">"হে আল্লাহ! আপনি ক্ষমাশীল, আপনি ক্ষমা করতে ভালোবাসেন। সুতরাং আমাকে ক্ষমা করে দিন।"</p>
+      <p class="hadith-ref">— তিরমিজি: ৩৫১৩ | আয়েশা রা. নবী ﷺ-কে জিজ্ঞেস করেছিলেন কদরের রাতে কী দুআ পড়বেন, তিনি এই দুআ শিখিয়েছেন</p>
+      <div class="dua-counter-row">
+        <button class="tasbih-btn small" id="duaBtn">
+          <span class="count-number small" id="duaCount">০</span>
+          <span class="tap-hint">পড়লাম</span>
+        </button>
+        <button class="btn-secondary small" id="duaReset">রিসেট</button>
+      </div>
+    </div>
+
+    <!-- Other Duas -->
+    <div class="dua-tabs">
+      <button class="dua-tab active" data-tab="maghfirah">ক্ষমার দুআ</button>
+      <button class="dua-tab" data-tab="rizq">রিজিকের দুআ</button>
+      <button class="dua-tab" data-tab="hidayah">হিদায়াতের দুআ</button>
+      <button class="dua-tab" data-tab="akhirah">আখিরাতের দুআ</button>
+      <button class="dua-tab" data-tab="family">পরিবারের দুআ</button>
+    </div>
+
+    <div class="dua-tab-content active" id="tab-maghfirah">
+      <div class="dua-mini-card">
+        <p class="arabic-text">رَبَّنَا اغْفِرْ لَنَا ذُنُوبَنَا وَكَفِّرْ عَنَّا سَيِّئَاتِنَا وَتَوَفَّنَا مَعَ الْأَبْرَارِ</p>
+        <p class="trans">"রব্বানাগফির লানা জুনুবানা ওয়া কাফফির আন্না সাইয়্যিআতিনা ওয়া তাওয়াফফানা মাআল আবরার"</p>
+        <p class="mean">"হে আমাদের রব! আমাদের গুনাহগুলো ক্ষমা করুন, আমাদের ত্রুটিগুলো মাফ করুন এবং সৎলোকদের সাথে আমাদের মৃত্যু দিন।"</p>
+        <p class="src">— সূরা আলে ইমরান: ১৯৩</p>
+      </div>
+      <div class="dua-mini-card">
+        <p class="arabic-text">اللَّهُمَّ إِنِّي ظَلَمْتُ نَفْسِي ظُلْمًا كَثِيرًا وَلَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ فَاغْفِرْ لِي مَغْفِرَةً مِنْ عِنْدِكَ وَارْحَمْنِي</p>
+        <p class="trans">"আল্লাহুম্মা ইন্নি জালামতু নাফসি জুলমান কাসিরা, ওয়া লা ইয়াগফিরুজ জুনুবা ইল্লা আনতা, ফাগফির লি মাগফিরাতান মিন ইন্দিকা ওয়ারহামনি"</p>
+        <p class="mean">"হে আল্লাহ! আমি নিজের উপর অনেক জুলুম করেছি। আপনি ছাড়া কেউ গুনাহ মাফ করতে পারে না। আপনার পক্ষ থেকে আমাকে মাফ করুন এবং দয়া করুন।"</p>
+        <p class="src">— বুখারি: ৮৩৪</p>
+      </div>
+    </div>
+
+    <div class="dua-tab-content hidden" id="tab-rizq">
+      <div class="dua-mini-card">
+        <p class="arabic-text">اللَّهُمَّ اكْفِنِي بِحَلَالِكَ عَنْ حَرَامِكَ وَأَغْنِنِي بِفَضْلِكَ عَمَّنْ سِوَاكَ</p>
+        <p class="trans">"আল্লাহুম্মাকফিনি বিহালালিকা আন হারামিকা, ওয়া আগনিনি বিফাদলিকা আম্মান সিওয়াক"</p>
+        <p class="mean">"হে আল্লাহ! হারামের পরিবর্তে হালাল দিয়ে আমাকে যথেষ্ট করুন এবং আপনার অনুগ্রহ দিয়ে আপনি ছাড়া সবার থেকে অমুখাপেক্ষী করুন।"</p>
+        <p class="src">— তিরমিজি: ৩৫৬৩</p>
+      </div>
+      <div class="dua-mini-card">
+        <p class="arabic-text">اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا وَرِزْقًا طَيِّبًا وَعَمَلًا مُتَقَبَّلًا</p>
+        <p class="trans">"আল্লাহুম্মা ইন্নি আসআলুকা ইলমান নাফিআ, ওয়া রিজকান তায়্যিবা, ওয়া আমালান মুতাকাব্বালা"</p>
+        <p class="mean">"হে আল্লাহ! আমি আপনার কাছে উপকারী জ্ঞান, পবিত্র রিজিক এবং কবুল হওয়ার মতো আমল চাই।"</p>
+        <p class="src">— ইবনে মাজাহ: ৯২৫</p>
+      </div>
+    </div>
+
+    <div class="dua-tab-content hidden" id="tab-hidayah">
+      <div class="dua-mini-card">
+        <p class="arabic-text">رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِنْ لَدُنْكَ رَحْمَةً</p>
+        <p class="trans">"রব্বানা লা তুজিগ কুলুবানা বা'দা ইজ হাদাইতানা ওয়া হাব লানা মিল্লাদুনকা রহমাহ"</p>
+        <p class="mean">"হে আমাদের রব! হিদায়াত দেওয়ার পরে আমাদের অন্তরকে বাঁকা করবেন না এবং আপনার কাছ থেকে আমাদেরকে রহমত দান করুন।"</p>
+        <p class="src">— সূরা আলে ইমরান: ৮</p>
+      </div>
+      <div class="dua-mini-card">
+        <p class="arabic-text">يَا مُقَلِّبَ الْقُلُوبِ ثَبِّتْ قَلْبِي عَلَى دِينِكَ</p>
+        <p class="trans">"ইয়া মুকাল্লিবাল কুলুব, সাব্বিত কালবি আলা দিনিক"</p>
+        <p class="mean">"হে অন্তর পরিবর্তনকারী! আমার অন্তরকে আপনার দ্বীনের উপর অবিচল রাখুন।"</p>
+        <p class="src">— তিরমিজি: ৩৫২২</p>
+      </div>
+    </div>
+
+    <div class="dua-tab-content hidden" id="tab-akhirah">
+      <div class="dua-mini-card">
+        <p class="arabic-text">رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ</p>
+        <p class="trans">"রব্বানা আতিনা ফিদ্দুনইয়া হাসানাতাও ওয়া ফিল আখিরাতি হাসানাতাও ওয়া কিনা আজাবান নার"</p>
+        <p class="mean">"হে আমাদের রব! আমাদেরকে দুনিয়ায় কল্যাণ দিন এবং আখিরাতেও কল্যাণ দিন। আমাদেরকে জাহান্নামের আজাব থেকে রক্ষা করুন।"</p>
+        <p class="src">— সূরা বাকারা: ২০১</p>
+      </div>
+      <div class="dua-mini-card">
+        <p class="arabic-text">اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ</p>
+        <p class="trans">"আল্লাহুম্মা আইন্নি আলা জিকরিকা ওয়া শুকরিকা ওয়া হুসনি ইবাদাতিক"</p>
+        <p class="mean">"হে আল্লাহ! আপনার জিকির করতে, কৃতজ্ঞতা জানাতে এবং সুন্দরভাবে ইবাদাত করতে আমাকে সাহায্য করুন।"</p>
+        <p class="src">— আবু দাউদ: ১৫২২</p>
+      </div>
+    </div>
+
+    <div class="dua-tab-content hidden" id="tab-family">
+      <div class="dua-mini-card">
+        <p class="arabic-text">رَبِّ اغْفِرْ لِي وَلِوَالِدَيَّ وَلِلْمُؤْمِنِينَ يَوْمَ يَقُومُ الْحِسَابُ</p>
+        <p class="trans">"রব্বিগফির লি ওয়া লিওয়ালিদাইয়্যা ওয়া লিলমুমিনিনা ইয়াওমা ইয়াকুমুল হিসাব"</p>
+        <p class="mean">"হে আমার রব! যেদিন হিসাব প্রতিষ্ঠিত হবে সেদিন আমাকে, আমার মা-বাবাকে এবং সকল মুমিনদের ক্ষমা করুন।"</p>
+        <p class="src">— সূরা ইবরাহিম: ৪১</p>
+      </div>
+      <div class="dua-mini-card">
+        <p class="arabic-text">رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ وَاجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا</p>
+        <p class="trans">"রব্বানা হাবলানা মিন আজওয়াজিনা ওয়া জুররিয়্যাতিনা কুররাতা আইউনিন ওয়াজআলনা লিলমুত্তাকিনা ইমামা"</p>
+        <p class="mean">"হে আমাদের রব! আমাদের স্বামী/স্ত্রী ও সন্তানদেরকে আমাদের চোখের শীতলতা করুন এবং আমাদেরকে মুত্তাকিদের নেতা বানান।"</p>
+        <p class="src">— সূরা ফুরকান: ৭৪</p>
+      </div>
+    </div>
+
+    <!-- Dua Reminder Cards -->
+    <div class="section-header" style="margin-top: 2.5rem;">
+      <h3>এগুলোর জন্যও দুআ করুন</h3>
+    </div>
+    <div class="reminder-grid">
+      <div class="reminder-card">🕋 হজ ও ওমরাহর তাওফিক</div>
+      <div class="reminder-card">👨‍👩‍👧 মা-বাবার জন্য রহমত</div>
+      <div class="reminder-card">💍 নেককার জীবনসঙ্গী</div>
+      <div class="reminder-card">🍼 সৎ ও নেককার সন্তান</div>
+      <div class="reminder-card">💰 হালাল রিজিক ও ঋণমুক্তি</div>
+      <div class="reminder-card">🌍 উম্মাহর জন্য শান্তি</div>
+      <div class="reminder-card">🎓 উপকারী জ্ঞান ও বরকত</div>
+      <div class="reminder-card">🛤️ ইসলামের উপর মৃত্যু</div>
+      <div class="reminder-card">🏥 সুস্বাস্থ্য ও শিফা</div>
+      <div class="reminder-card">😇 জান্নাতুল ফেরদাউস</div>
+    </div>
+  </section>
+
+  <!-- ====== QURAN SECTION ====== -->
+  <section class="section quran-section" id="quran">
+    <div class="section-header">
+      <span class="section-badge">📖 কুরআন তিলাওয়াত</span>
+      <h2>রাতের কুরআন</h2>
+      <p class="section-sub">কদরের রাতে সর্বোচ্চ তিলাওয়াত করুন</p>
+    </div>
+
+    <!-- Surah Al-Qadr full -->
+    <div class="quran-card featured-quran">
+      <div class="quran-card-header">
+        <div>
+          <span class="surah-name">সূরা আল-কদর</span>
+          <span class="surah-num">সূরা নং: ৯৭ | আয়াত: ৫</span>
+        </div>
+        <span class="surah-benefit">এই রাতেই নাজিল হয়েছে!</span>
+      </div>
+      <div class="surah-full">
+        <div class="ayah">
+          <span class="ayah-num">١</span>
+          <p class="ayah-arabic">إِنَّا أَنزَلْنَاهُ فِي لَيْلَةِ الْقَدْرِ</p>
+          <p class="ayah-bangla">নিশ্চয়ই আমি এটি (কুরআন) লাইলাতুল কদরে নাজিল করেছি।</p>
+        </div>
+        <div class="ayah">
+          <span class="ayah-num">٢</span>
+          <p class="ayah-arabic">وَمَا أَدْرَاكَ مَا لَيْلَةُ الْقَدْرِ</p>
+          <p class="ayah-bangla">আর আপনি কি জানেন লাইলাতুল কদর কী?</p>
+        </div>
+        <div class="ayah">
+          <span class="ayah-num">٣</span>
+          <p class="ayah-arabic">لَيْلَةُ الْقَدْرِ خَيْرٌ مِّنْ أَلْفِ شَهْرٍ</p>
+          <p class="ayah-bangla">লাইলাতুল কদর হাজার মাসের চেয়েও উত্তম।</p>
+        </div>
+        <div class="ayah">
+          <span class="ayah-num">٤</span>
+          <p class="ayah-arabic">تَنَزَّلُ الْمَلَائِكَةُ وَالرُّوحُ فِيهَا بِإِذْنِ رَبِّهِم مِّن كُلِّ أَمْرٍ</p>
+          <p class="ayah-bangla">এতে ফেরেশতারা এবং রুহ (জিবরাঈল আ.) তাদের রবের অনুমতিক্রমে প্রতিটি বিষয় নিয়ে অবতরণ করেন।</p>
+        </div>
+        <div class="ayah">
+          <span class="ayah-num">٥</span>
+          <p class="ayah-arabic">سَلَامٌ هِيَ حَتَّىٰ مَطْلَعِ الْفَجْرِ</p>
+          <p class="ayah-bangla">এটি শান্তি — ফজর উদয় হওয়া পর্যন্ত।</p>
+        </div>
+      </div>
+      <div class="quran-counter-row" style="margin-top: 1.2rem;">
+        <button class="count-btn" id="qadr-btn">তিলাওয়াত করলাম ✓</button>
+        <span class="quran-count-display" id="qadr-display">০ বার</span>
+      </div>
+    </div>
+
+    <!-- Surah Ikhlas -->
+    <div class="quran-card">
+      <div class="quran-card-header">
+        <div>
+          <span class="surah-name">সূরা আল-ইখলাস</span>
+          <span class="surah-num">সূরা নং: ১১২</span>
+        </div>
+        <span class="surah-benefit">৩ বার = ১ কুরআন খতম</span>
+      </div>
+      <div class="surah-full compact">
+        <div class="ayah">
+          <span class="ayah-num">١</span>
+          <p class="ayah-arabic">قُلْ هُوَ اللَّهُ أَحَدٌ</p>
+        </div>
+        <div class="ayah">
+          <span class="ayah-num">٢</span>
+          <p class="ayah-arabic">اللَّهُ الصَّمَدُ</p>
+        </div>
+        <div class="ayah">
+          <span class="ayah-num">٣</span>
+          <p class="ayah-arabic">لَمْ يَلِدْ وَلَمْ يُولَدْ</p>
+        </div>
+        <div class="ayah">
+          <span class="ayah-num">٤</span>
+          <p class="ayah-arabic">وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ</p>
+        </div>
+      </div>
+      <p class="quran-hadith">নবী ﷺ বলেছেন: সূরা ইখলাস কুরআনের এক-তৃতীয়াংশের সমতুল্য। — বুখারি: ৫০১৩</p>
+      <div class="quran-counter-row">
+        <button class="count-btn" id="ikhlas-btn">পড়লাম ✓</button>
+        <span class="quran-count-display" id="ikhlas-display">০ / ৩</span>
+      </div>
+      <div class="progress-bar slim">
+        <div class="progress-fill" id="ikhlas-progress"></div>
+      </div>
+      <div class="completed-badge hidden" id="ikhlas-done">✅ আলহামদুলিল্লাহ! কুরআন খতমের সওয়াব!</div>
+    </div>
+
+    <!-- Surah Falaq + Nas -->
+    <div class="quran-card">
+      <div class="quran-card-header">
+        <div>
+          <span class="surah-name">সূরা আল-ফালাক ও সূরা আন-নাস</span>
+        </div>
+        <span class="surah-benefit">সুরক্ষার দুআ</span>
+      </div>
+      <p class="quran-instruction">ঘুমানোর আগে সূরা আল-ইখলাস, আল-ফালাক ও আন-নাস ৩ বার করে পড়ে হাতে ফুঁ দিয়ে সারা শরীরে মাসেহ করুন।</p>
+      <p class="quran-hadith">আয়েশা রা. বলেন: নবী ﷺ প্রতি রাতে ঘুমানোর আগে এটি করতেন। — বুখারি: ৫০১৭</p>
+      <button class="btn-complete" id="falaq-btn">সম্পন্ন করলাম ✓</button>
+      <div class="completed-badge hidden" id="falaq-done">✅ আল্লাহ আপনাকে সব অনিষ্ট থেকে রক্ষা করুন!</div>
+    </div>
+
+    <!-- Baqarah Last 2 -->
+    <div class="quran-card">
+      <div class="quran-card-header">
+        <div>
+          <span class="surah-name">সূরা বাকারার শেষ ২ আয়াত</span>
+          <span class="surah-num">আয়াত: ২৮৫-২৮৬</span>
+        </div>
+        <span class="surah-benefit">পুরো রাতের সুরক্ষা</span>
+      </div>
+      <div class="surah-full compact">
+        <div class="ayah">
+          <span class="ayah-num">٢٨٥</span>
+          <p class="ayah-arabic small">آمَنَ الرَّسُولُ بِمَا أُنزِلَ إِلَيْهِ مِن رَّبِّهِ وَالْمُؤْمِنُونَ ۚ كُلٌّ آمَنَ بِاللَّهِ وَمَلَائِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ...</p>
+        </div>
+        <div class="ayah">
+          <span class="ayah-num">٢٨٦</span>
+          <p class="ayah-arabic small">لَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا وُسْعَهَا ۚ لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا اكْتَسَبَتْ...</p>
+        </div>
+      </div>
+      <p class="quran-hadith">নবী ﷺ বলেছেন: যে ব্যক্তি রাতে সূরা বাকারার শেষ দুই আয়াত পড়বে, এটা তার জন্য যথেষ্ট। — বুখারি: ৫০০৯</p>
+      <button class="btn-complete" id="baqarah-btn">সম্পন্ন করলাম ✓</button>
+      <div class="completed-badge hidden" id="baqarah-done">✅ মাশাআল্লাহ! আল্লাহ কবুল করুন!</div>
+    </div>
+
+    <!-- Ayatul Kursi -->
+    <div class="quran-card">
+      <div class="quran-card-header">
+        <div>
+          <span class="surah-name">আয়াতুল কুরসি</span>
+          <span class="surah-num">সূরা বাকারা: ২৫৫</span>
+        </div>
+        <span class="surah-benefit">কুরআনের সর্বোচ্চ আয়াত</span>
+      </div>
+      <div class="surah-full compact">
+        <div class="ayah">
+          <p class="ayah-arabic small">اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ ۚ لَّهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ...</p>
+        </div>
+      </div>
+      <p class="quran-hadith">নবী ﷺ বলেছেন: প্রতি ফরজ নামাজের পর আয়াতুল কুরসি পড়লে পরবর্তী নামাজ পর্যন্ত জান্নাতের পথে কোনো বাধা থাকে না। — নাসাঈ: ৯৯২৮</p>
+      <button class="btn-complete" id="kursi-btn">পড়লাম ✓</button>
+      <div class="completed-badge hidden" id="kursi-done">✅ আল্লাহ আপনাকে জান্নাতের পথ সহজ করুন!</div>
+    </div>
+  </section>
+
+  <!-- ====== CHECKLIST ====== -->
+  <section class="section plan-section" id="checklist-section">
+    <div class="section-header">
+      <span class="section-badge">📋 ইবাদাত চেকলিস্ট</span>
+      <h2>রাতের ইবাদাতের ধাপ</h2>
+      <p class="section-sub">প্রতিটি ধাপ শেষ করে টিক দিন</p>
+    </div>
+    <div class="checklist" id="checklist">
+      <label class="check-card">
+        <input type="checkbox" />
+        <span class="check-icon">🕌</span>
+        <span class="check-text">আন্তরিক নিয়ত ও তাওবা করুন</span>
+      </label>
+      <label class="check-card">
+        <input type="checkbox" />
+        <span class="check-icon">💧</span>
+        <span class="check-text">অজু করুন</span>
+      </label>
+      <label class="check-card">
+        <input type="checkbox" />
+        <span class="check-icon">🙏</span>
+        <span class="check-text">তাহাজ্জুদ নামাজ পড়ুন (কমপক্ষে ২ রাকাত)</span>
+      </label>
+      <label class="check-card">
+        <input type="checkbox" />
+        <span class="check-icon">🌙</span>
+        <span class="check-text">বিতর নামাজ পড়ুন</span>
+      </label>
+      <label class="check-card">
+        <input type="checkbox" />
+        <span class="check-icon">📖</span>
+        <span class="check-text">সূরা আল-কদর তিলাওয়াত করুন</span>
+      </label>
+      <label class="check-card">
+        <input type="checkbox" />
+        <span class="check-icon">📿</span>
+        <span class="check-text">কদরের বিশেষ দুআ ১০০+ বার পড়ুন</span>
+      </label>
+      <label class="check-card">
+        <input type="checkbox" />
+        <span class="check-icon">📿</span>
+        <span class="check-text">তাসবিহ: সুবহানাল্লাহ, আলহামদুলিল্লাহ, আল্লাহু আকবার — ৩৩ বার করে</span>
+      </label>
+      <label class="check-card">
+        <input type="checkbox" />
+        <span class="check-icon">😢</span>
+        <span class="check-text">ইস্তিগফার — আন্তরিকভাবে ক্ষমা চান</span>
+      </label>
+      <label class="check-card">
+        <input type="checkbox" />
+        <span class="check-icon">🤲</span>
+        <span class="check-text">নিজের, পরিবার ও উম্মাহর জন্য দুআ করুন</span>
+      </label>
+      <label class="check-card">
+        <input type="checkbox" />
+        <span class="check-icon">📖</span>
+        <span class="check-text">সূরা ইখলাস ৩ বার পড়ুন</span>
+      </label>
+      <label class="check-card">
+        <input type="checkbox" />
+        <span class="check-icon">📖</span>
+        <span class="check-text">সূরা বাকারার শেষ ২ আয়াত পড়ুন</span>
+      </label>
+      <label class="check-card">
+        <input type="checkbox" />
+        <span class="check-icon">🌅</span>
+        <span class="check-text">ফজরের নামাজ জামাতে পড়ুন</span>
+      </label>
+    </div>
+    <div class="checklist-progress">
+      <p id="checklistStatus">০ / ১২ সম্পন্ন</p>
+    </div>
+  </section>
+
+  <!-- ====== LAST MINUTE GUIDE ====== -->
+  <section class="section last-minute-section" id="lastminute">
+    <div class="section-header">
+      <span class="section-badge">⚡ জরুরি গাইড</span>
+      <h2>হাতে মাত্র ১৫ মিনিট?</h2>
+      <p class="section-sub">ঘাবড়াবেন না — এই পদক্ষেপগুলো অনুসরণ করুন</p>
+    </div>
+    <div class="quick-steps">
+      <div class="quick-step">
+        <span class="step-icon">🚿</span>
+        <div>
+          <strong>অজু করুন</strong>
+          <p>সাথে সাথে অজু করুন। অজুর সাথেই তাহিয়্যাতুল অজু ২ রাকাত পড়তে পারবেন।</p>
+        </div>
+      </div>
+      <div class="quick-step">
+        <span class="step-icon">📿</span>
+        <div>
+          <strong>কদরের দুআ পড়তে থাকুন</strong>
+          <p>সেহরি বানাতে বানাতে বারবার "আল্লাহুম্মা ইন্নাকা আফুউন..." পড়ুন — ১০ মিনিটে অনেকবার হয়।</p>
+        </div>
+      </div>
+      <div class="quick-step">
+        <span class="step-icon">📖</span>
+        <div>
+          <strong>৩ বার সূরা ইখলাস পড়ুন</strong>
+          <p>মাত্র ৩ মিনিট — পুরো কুরআন খতমের সওয়াব পাওয়ার সুযোগ!</p>
+        </div>
+      </div>
+      <div class="quick-step">
+        <span class="step-icon">🤲</span>
+        <div>
+          <strong>মনের গভীর দুআ করুন</strong>
+          <p>যা চান তা বাংলায় হলেও করুন — আল্লাহ সব ভাষা বোঝেন। আন্তরিকতাই মূল।</p>
+        </div>
+      </div>
+      <div class="quick-step">
+        <span class="step-icon">🙏</span>
+        <div>
+          <strong>২ রাকাত নামাজ পড়ুন</strong>
+          <p>সময় থাকলে সংক্ষিপ্ত হলেও ২ রাকাত পড়ুন — একটি মুহূর্তও হারাবেন না।</p>
+        </div>
+      </div>
+      <div class="quick-step">
+        <span class="step-icon">🌅</span>
+        <div>
+          <strong>ফজরের নামাজ মিস করবেন না</strong>
+          <p>ফজরের জামাত পেলে পুরো রাত জেগে ইবাদাতের মতো সওয়াব পাওয়া যায়। — মুসলিম: ৬৫৬</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="crescent-small">🌙</div>
+    <p class="footer-dua">اللَّهُمَّ بَلِّغْنَا لَيْلَةَ الْقَدْرِ وَتَقَبَّلْ مِنَّا</p>
+    <p class="footer-msg">"হে আল্লাহ! আমাদেরকে লাইলাতুল কদর পর্যন্ত পৌঁছে দিন এবং আমাদের সমস্ত ইবাদাত কবুল করুন।"</p>
+    <p class="footer-ameen">— আমিন ইয়া রব্বাল আলামিন —</p>
+    <div class="footer-links">
+      <a href="#top">উপরে যান ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
