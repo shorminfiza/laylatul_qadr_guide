@@ -104,8 +104,8 @@ No frameworks. No build tools. No dependencies. Pure HTML/CSS/JS — runs anywhe
 ## 🚀 Getting Started
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/laylatul-qadr-companion.git
-cd laylatul-qadr-companion
+git clone https://github.com/shorminfiza/laylatul_qadr_guide
+cd laylatul_qadr_guide
 # Open index.html in any browser — that's it.
 ```
 
@@ -116,7 +116,7 @@ Or just open `index.html` directly. No server required.
 ## 📂 Project Structure
 
 ```
-laylatul-qadr-companion/
+laylatul_qadr_guide/
 ├── index.html      # Full app structure & content (Arabic, Bengali, English)
 ├── style.css       # Complete styling — dark navy/gold theme, responsive
 └── script.js       # All interactivity — counters, tabs, accordion, storage
